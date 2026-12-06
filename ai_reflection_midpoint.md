@@ -18,4 +18,9 @@ Rachid: visualization design
 
 AI helped mainly as a visualization design collaborator. Given the Phase 1 goals and datasets, it proposed chart types that mapped well to the analysis questions: a cumulative confidence sweep to show prediction drift, a cross-dataset comparison to show shifts in confidence and predicted sound families, and a mistakes-only confusion matrix to show which sound families replaced animal predictions. It also helped implement these quickly in Plotly and drafted “how to read the chart” explanations and takeaways.
 
+Challenges: 
+
+There weren't any major challenges for the AI assisted pair. Some of the issues encountered were when the AI would make a suggestion that was not in scope for phase 1, such as suggesting to do a dimensionality reduction (pca) when it wasn't required. 
+
 The human role remained central: deciding which suggestions to accept or reject (e.g. keeping PCA for Phase II), keeping the scope on the model’s final outputs, and checking that the reported numbers matched the plots. Overall, AI sped up chart ideation, implementation and interpretation, while we decided what was relevant and in scope.
+
