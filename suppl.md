@@ -29,7 +29,7 @@ A vacuum cleaner clip read as airplane (top AudioSet label "Jet engine") and a r
 ## S4. Listening panel (section 5)
 
 A menu-based panel: choose a layer, a class and wrong or correct, then press the button to hear the clip, see its place in the t-SNE map, see both explanation maps, and hear its three nearest neighbours.
-Use: listening to wrong steady clips and their neighbours to check, by ear, whether the clip sounds like its neighbours or like an engine. *[add two or three clip indices and what you heard]*
+Use: listening to wrong steady clips and their neighbours to check, by ear, whether the clip sounds like its neighbours or like an engine. 
 
 ## S5. Further views in the notebook appendix
 A probability explorer (top 10 AudioSet probabilities of one clip), a confusion matrix with click-through to the clips, and a perturbation playground (filter a clip, add noise, and see the output change). They are for exploring the model and were not needed for the argument.
