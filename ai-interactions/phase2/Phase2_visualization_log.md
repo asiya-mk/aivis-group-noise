@@ -1,6 +1,6 @@
 # AI Interaction Log, Phase II (AI-aided pair: Gurmehak Khera + Elif Beyza Gökdemir)
 
-Part A (errors on clean audio), notebook: `notebooks/phase2/ai_pair/Phase2_A_clean_errors_AI_pair.ipynb`.
+Part A (errors on clean audio), notebook: `notebooks/phase2/ai_aided_pair/Phase2_AI_Pair.ipynb`.
 The table of all prompts is in `phase2_AI_interaction_log.csv`; this file lists the visualization suggestions, our decisions and what we read from the plots.
 
 ## Important Prompts Used

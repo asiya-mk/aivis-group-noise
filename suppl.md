@@ -1,7 +1,7 @@
 # Supplementary material (Phase II, AI-aided pair: Gurmehak Khera + Elif Beyza Gökdemir)
 
 Visualizations and findings that did not fit into the presentation. The main story is in the slides: the top AudioSet labels, the layer score, the input-only baseline, the frequency profile and the perturbation test.
-Notebook: `notebooks/phase2/ai_pair/Phase2_A_clean_errors_AI_pair.ipynb`.
+Notebook: `notebooks/phase2/ai_aided_pair/Phase2_AI_Pair.ipynb`.
 
 ## S1. Nearest neighbours per layer (Part A, section 1b)
 
